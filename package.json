@@ -1,0 +1,10 @@
+{
+  "name": "nadhifmf-portfolio",
+  "version": "1.0.0",
+  "description": "Nadhif Muhammad Fauzan - Vercel Portfolio",
+  "main": "api/portfolio/data.js",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {}
+}

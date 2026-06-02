@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title>Nadhif Muhammad Fauzan — Backend Developer & Software Engineer</title>
+    <meta name="description" content="Portfolio of Nadhif Muhammad Fauzan, a skilled Backend Developer and Software Engineer specializing in Python, Django, Docker, and scalable server architectures.">
+    <meta name="keywords" content="Backend Developer, Software Engineer, Python, Django, Docker, Guillotina, Web Development, Jakarta">
+    
+    <!-- OpenGraph Meta Tags -->
+    <meta property="og:title" content="Nadhif Muhammad Fauzan — Portfolio">
+    <meta property="og:description" content="Backend Developer & Software Engineer specializing in high-performance Python architectures. Check out my projects and achievements.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nadhifmf.is-a.dev/">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+    <!-- Ambient Animated Background Blobs -->
+    <div class="bg-shape shape-1" aria-hidden="true"></div>
+    <div class="bg-shape shape-2" aria-hidden="true"></div>
+    <div class="bg-shape shape-3" aria-hidden="true"></div>
+
+    <!-- Interactive Custom Cursor Glow -->
+    <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+    <!-- Modern Floating Navigation Bar -->
+    <nav class="site-nav" id="site-nav" style="display: none;">
+        <div class="nav-container">
+            <a href="#hero" class="nav-brand">NMF</a>
+            <div class="nav-links">
+                <a href="#about" id="nav-link-about">About</a>
+                <a href="#techstacks" id="nav-link-techstacks">Skills</a>
+                <a href="#projects" id="nav-link-projects">Projects</a>
+                <a href="#achievements" id="nav-link-achievements">Achievements</a>
+                <a href="#contact" id="nav-link-contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container" id="app-content" style="display: none;">
+        <!-- HERO SECTION -->
+        <header class="main-header slide-up" id="hero">
+            <div class="hero-tag">Backend Engineer</div>
+            <h1 class="gradient-text" id="profile-name">Loading…</h1>
+            <p class="welcome-text" id="profile-bio">Loading…</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary" id="cta-projects">View Work</a>
+                <a href="#contact" class="btn btn-secondary" id="cta-contact">Get in Touch</a>
+            </div>
+        </header>
+
+        <!-- ABOUT -->
+        <section class="glass-panel slide-up delay-1" id="about">
+            <h2><i class="fa-solid fa-user gradient-text"></i> About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p id="profile-about-text">Loading…</p>
+                </div>
+                <div class="about-image">
+                    <div class="img-wrapper">
+                        <img id="profile-image" src="" alt="Profile Picture">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECH STACKS SECTION -->
+        <section class="glass-panel slide-up delay-2" id="techstacks">
+            <h2><i class="fa-solid fa-layer-group gradient-text"></i> Tech Stacks</h2>
+            <p class="techstacks-hint">Select a skill to filter projects built with it</p>
+            <div id="techstacks-container"></div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="slide-up delay-3">
+            <div class="section-header-row">
+                <h2 class="section-title">
+                    <i class="fa-solid fa-folder-open gradient-text"></i> Selected Projects
+                </h2>
+                <button class="btn btn-text" id="clear-filter-btn" style="display: none;">
+                    Clear Filter <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="projects-grid" id="projects-container"></div>
+        </section>
+
+        <!-- ACHIEVEMENTS SECTION -->
+        <section class="glass-panel slide-up delay-6" id="achievements">
+            <h2><i class="fa-solid fa-trophy gradient-text"></i> Core Achievements</h2>
+            <div class="timeline-wrapper">
+                <ul class="timeline-list" id="achievements-container"></ul>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="glass-panel slide-up delay-7" id="contact">
+            <h2><i class="fa-solid fa-envelope gradient-text"></i> Contact & Connections</h2>
+            <div class="contact-row">
+                <div class="contact-column">
+                    <div class="contact-info" id="contacts-container"></div>
+                </div>
+                <div class="contact-column">
+                    <div class="social-links" id="social-links-container"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="glass-panel slide-up delay-8 text-center">
+            <p id="footer-text"></p>
+        </footer>
+    </main>
+
+    <!-- Interactive Skeleton Page Loader -->
+    <div id="loader" class="loader-overlay">
+        <div class="loader-content">
+            <div class="loader-spinner">
+                <div class="double-bounce1"></div>
+                <div class="double-bounce2"></div>
+            </div>
+            <span class="loader-label">Initializing Portfolio</span>
+        </div>
+    </div>
+
+    <!-- Frontend logic -->
+    <script src="js/portfolio.js"></script>
+</body>
+</html>
